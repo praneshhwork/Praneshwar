@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm praneshhwork 👋
+# Hey, I'm Praneshwar 👋
 
 ### AI Automation Engineer | AI Agent Developer
 
@@ -24,9 +24,9 @@ I'm focused on building real-world solutions with workflow automation, AI tools,
 ## Skills & Tools
 
 **Automation:** n8n, workflow design, webhooks  
-**Development:** Python, JavaScript, Git, GitHub  
-**Integrations:** REST APIs, JSON, Google Sheets  
-**AI:** LLM integrations, AI agents, Claude Code
+**Development:** Python, Git, GitHub  
+**Integrations:** REST APIs, JSON, Google Sheets ,Fast API  
+**AI:** LLM integrations, AI agents, Claude Code, crew Ai, RAG
 
 > This list reflects my current learning and project focus. I'll keep it updated as I build and demonstrate more work.
 
